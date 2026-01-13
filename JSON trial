@@ -1,0 +1,42 @@
+[
+  {
+    "order_id": 1001,
+    "order_date": "2024-03-01 10:30",
+    "store_id": "IN-01",
+    "channel": "online",
+    "amount": 2500,
+    "currency": "INR",
+    "timezone": "IST",
+    "customer_email": "abc@gmail.com"
+  },
+  {
+    "order_id": 1002,
+    "order_date": "2024-03-01 09:15",
+    "store_id": "US-02",
+    "channel": "store",
+    "amount": 45,
+    "currency": "USD",
+    "timezone": "PST",
+    "customer_email": "john@example.com"
+  },
+  {
+    "order_id": 1003,
+    "order_date": "2024-03-01 21:50",
+    "store_id": "UK-03",
+    "channel": "online",
+    "amount": 38,
+    "currency": "GBP",
+    "timezone": "GMT",
+    "customer_email": "sarah@test.co.uk"
+  },
+  {
+    "order_id": 1004,
+    "order_date": "2024-03-02 01:10",
+    "store_id": "IN-01",
+    "channel": "store",
+    "amount": 1800,
+    "currency": "INR",
+    "timezone": "IST",
+    "customer_email": "xyz@yahoo.com"
+  }
+]
